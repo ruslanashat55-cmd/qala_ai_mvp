@@ -1,0 +1,5 @@
+primaryColor = "#2563EB"        # Цвет кнопок и активных элементов
+backgroundColor = "#F8FAFC"     # Основной фон страницы
+secondaryBackgroundColor = "#FFFFFF" # Фон карточек, сайдбара и полей ввода
+textColor = "#0F172A"           # Цвет основного текста
+font = "sans serif"             # Шрифт: "sans serif", "serif" или "monospace"
