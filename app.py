@@ -7,6 +7,36 @@ from PIL import Image
 from streamlit_folium import st_folium
 
 st.set_page_config(page_title="QALA AI", layout="wide")
+import streamlit as st
+
+st.set_page_config(
+    page_title="QALA AI",
+    page_icon="🏙️",
+    layout="wide",  # "centered" или "wide"
+)
+
+st.markdown(
+    """
+    <style>
+        .block-container {
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+        .stButton > button {
+            border-radius: 10px;
+            font-weight: 600;
+            padding: 0.5rem 1.2rem;
+        }
+        div[data-testid="stMetric"] {
+            background-color: var(--secondary-background-color);
+            border-radius: 12px;
+            padding: 12px 16px;
+            border: 1px solid rgba(128, 128, 128, 0.15);
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 st.title("QALA AI — проверка доступности улиц")
 
 DATA_FILE = "incidents.json"
@@ -79,7 +109,7 @@ with tab1:
             incidents.append(record)
             save_incidents(incidents)
             st.success(
-                f"Готово! Проблема: *{category}, приоритет: *{priority}*, точность: *{confidence}**."
+                f"Готово! Проблема: **{category}**, приоритет: **{priority}**, точность: **{confidence}**."
             )
 
 with tab2:
